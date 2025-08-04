@@ -1,0 +1,17 @@
+.header {
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+}
+
+h1 {
+    font-size: 2rem;
+    color: #333;
+}
+
+nav {
+    
+    display: flex;
+    justify-content: flex-start;
+    gap: 16px;
+}
